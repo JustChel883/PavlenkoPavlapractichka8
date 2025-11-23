@@ -1,7 +1,7 @@
 <resources>
     <string name="app_name">PavlenkoPavlapractichka8</string>
     <string name="next">Next</string>
-    <string name="book">Cook Book</string>
+    <string name="book">CookBook</string>
     <string name="borsh">Борщ</string>
     <string name="caesar">Цезарь</string>
     <string name="pancakes">Блинчики</string>
